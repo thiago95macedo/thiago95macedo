@@ -70,7 +70,7 @@ O [site oficial](https://www.thiagomacedo.com.br) apresenta a visão executiva; 
 
 <br/>
 
-### Portfólio de Repositórios (Código Privado & Aberto)
+### Portfólio de Repositórios (Código Privado)
 
 > A maior parte do meu trabalho é desenvolvida em **repositórios privados** (código-fonte proprietário sob confidencialidade, com autoria e entregas reais). Abaixo estão os principais projetos próprios e repositórios em que atuo diretamente:
 
@@ -81,8 +81,7 @@ O [site oficial](https://www.thiagomacedo.com.br) apresenta a visão executiva; 
 | **WETH Agent Coordination & Skills** | `Código privado` | Arquitetura de governança, catálogo de skills especializadas e coordenação de agentes de IA para engenharia de software e operações. |
 | **HostWETH & Automação WHMCS** | `Código privado` | Infraestrutura gerenciada **Linux**, módulos e hooks **WHMCS/PHP** e scripts operacionais de provisionamento e hospedagem. |
 | **Infraestrutura WETH & Painel Operacional** | `Código privado` | Orquestração local e produtiva com **Docker**, proxy reverso **Caddy**, DNS, inventário automatizado e dashboard web. |
-| **Portais Institucionais (`thiagomacedo.com.br`, `SINTRENORTE`, `PAC`)** | `Código privado` | Website oficial e plataformas administrativas em **PHP**, **MySQL** e frontend moderno para presença executiva e gestão setorial. |
-| [**weth_icons**](https://github.com/thiago95macedo/weth_icons) | `Público` | Biblioteca e identidade visual de ícones do ecossistema WETH em **JavaScript** e SVG. |
+| **Portais e Plataformas Institucionais (`SINTRENORTE`, `Patrulha Aérea Civil da Amazônia Legal`, `JTLab`, `INFA`, `WETH Tecnologia`, entre outros)** | `Código privado` | Websites institucionais e sistemas administrativos em **PHP**, **MySQL** e frontend moderno para gestão setorial, associados, operações e serviços digitais. |
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
