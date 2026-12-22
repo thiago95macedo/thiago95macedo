@@ -132,18 +132,22 @@ Atuo na interseção entre **engenharia de software, inteligência artificial ap
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=thiago95macedo&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=07111f&title_color=67a8ff&icon_color=2c6fca&text_color=edf2f7" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiago95macedo&layout=compact&hide_border=true&langs_count=8&bg_color=07111f&title_color=67a8ff&text_color=edf2f7" alt="Linguagens mais utilizadas" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=thiago95macedo&hide_border=true&background=07111f&ring=2c6fca&fire=67a8ff&currStreakLabel=67a8ff&sideLabels=edf2f7&currStreakNum=edf2f7&sideNums=edf2f7&dates=8b949e" alt="Sequência de contribuições" width="72%" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thiago95macedo&bg_color=07111f&color=edf2f7&line=2c6fca&point=67a8ff&area=true&area_color=2c6fca&hide_border=true" alt="Gráfico de atividade no GitHub" width="100%" />
+<img src="assets/github-activity.svg" alt="Atividade no GitHub — 617 contribuições nos últimos 12 meses incluindo repositórios privados" width="100%" />
 
 </div>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=thiago95macedo&show_icons=true&hide_border=false&border_color=18283b&border_radius=12&rank_icon=github&include_all_commits=true&bg_color=07111f&title_color=67a8ff&icon_color=2c6fca&text_color=edf2f7" alt="Estatísticas públicas do GitHub" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://streak-stats.demolab.com?user=thiago95macedo&hide_border=false&border=18283b&border_radius=12&background=07111f&ring=2c6fca&fire=67a8ff&currStreakLabel=67a8ff&sideLabels=edf2f7&currStreakNum=edf2f7&sideNums=edf2f7&dates=8b949e" alt="Sequência de contribuições no GitHub" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<sub><strong>Visibilidade pública &amp; privada:</strong> o painel consolidado e a sequência de contribuições incluem contribuições privadas anonimizadas do GitHub (617 nos últimos 12 meses). O card de estatísticas à esquerda reflete apenas repositórios públicos via API aberta.</sub>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
