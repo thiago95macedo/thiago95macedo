@@ -70,18 +70,19 @@ O [site oficial](https://www.thiagomacedo.com.br) apresenta a visão executiva; 
 
 <br/>
 
-### Evidência Técnica · Repositórios Públicos
+### Portfólio de Repositórios (Código Privado & Aberto)
 
-| Repositório | Foco |
-|:--|:--|
-| [**thunderbird-mcp**](https://github.com/thiago95macedo/thunderbird-mcp) | Integração MCP e automação com Thunderbird |
-| [**calculadora-rtc-simples-nacional**](https://github.com/thiago95macedo/calculadora-rtc-simples-nacional) | Reforma Tributária — Simples Nacional |
-| [**calculadora-rtc-regime-regular**](https://github.com/thiago95macedo/calculadora-rtc-regime-regular) | Reforma Tributária — Regime Regular |
-| [**nfelib**](https://github.com/thiago95macedo/nfelib) | Ecossistema Python para documentos fiscais eletrônicos |
-| [**BrazilFiscalReport**](https://github.com/thiago95macedo/BrazilFiscalReport) | Geração de relatórios fiscais brasileiros |
-| [**receita-tools**](https://github.com/thiago95macedo/receita-tools) | Ferramentas para rotinas e dados fiscais |
+> A maior parte do meu trabalho é desenvolvida em **repositórios privados** (código-fonte proprietário sob confidencialidade, com autoria e entregas reais). Abaixo estão os principais projetos próprios e repositórios em que atuo diretamente:
 
-<sub>A maior parte das entregas produtivas ocorre em repositórios privados sob confidencialidade. Os repositórios acima reúnem contribuições abertas, adaptações e ferramentas técnicas públicas.</sub>
+| Projeto / Repositório | Visibilidade | Escopo Técnico |
+|:--|:--|:--|
+| **WETH SGI / Core WETH** | `Código privado` | Plataforma modular de gestão empresarial em **Python**, **PostgreSQL** e **Owl 3**, com controle granular de acesso, automação e camada de IA. |
+| **Ecossistema MCP (`weth-mcp`, `whmcs-mcp`, `whm-mcp`, `cpanel-mcp`, `cloudflare-mcp`)** | `Código privado` | Conjunto de servidores **Model Context Protocol (MCP)** conectando agentes de IA a ERP, faturamento WHMCS, servidores WHM/cPanel e cloud. |
+| **WETH Agent Coordination & Skills** | `Código privado` | Arquitetura de governança, catálogo de skills especializadas e coordenação de agentes de IA para engenharia de software e operações. |
+| **HostWETH & Automação WHMCS** | `Código privado` | Infraestrutura gerenciada **Linux**, módulos e hooks **WHMCS/PHP** e scripts operacionais de provisionamento e hospedagem. |
+| **Infraestrutura WETH & Painel Operacional** | `Código privado` | Orquestração local e produtiva com **Docker**, proxy reverso **Caddy**, DNS, inventário automatizado e dashboard web. |
+| **Portais Institucionais (`thiagomacedo.com.br`, `SINTRENORTE`, `PAC`)** | `Código privado` | Website oficial e plataformas administrativas em **PHP**, **MySQL** e frontend moderno para presença executiva e gestão setorial. |
+| [**weth_icons**](https://github.com/thiago95macedo/weth_icons) | `Público` | Biblioteca e identidade visual de ícones do ecossistema WETH em **JavaScript** e SVG. |
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
