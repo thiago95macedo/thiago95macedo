@@ -39,12 +39,12 @@
 O [site oficial](https://www.thiagomacedo.com.br) apresenta a visão executiva; este perfil reúne o que construo em código, arquitetura e operação.
 
 <div align="center">
-  <img src="assets/ai-architecture.svg" alt="Arquitetura de IA Aplicada: LLMs e Agentes, Tool Calling e MCP, Sistemas e APIs, Infraestrutura e Produção" width="100%" />
+  <img src="assets/ai-architecture.svg" alt="Fluxo de arquitetura: IA e LLMs, MCP e APIs, Sistemas, Produção" width="100%" />
 </div>
 
 <br/>
 
-> **Inteligência artificial e agentes** — Desenvolvimento de fluxos com modelos de linguagem (LLMs), orquestração de tarefas, *tool calling* e protocolos **MCP (Model Context Protocol)** conectados a APIs e rotinas reais.
+> **Inteligência artificial e agentes** — Fluxos com modelos de linguagem (LLMs), orquestração de tarefas, *tool calling* e protocolos **MCP (Model Context Protocol)** conectados a APIs e rotinas reais.
 
 > **Arquitetura de soluções** — Concepção e engenharia de plataformas modulares, sistemas corporativos e portais web em **Python**, **PHP** e **JavaScript**, com modelagem relacional em **PostgreSQL** e **MySQL**.
 
@@ -56,9 +56,17 @@ O [site oficial](https://www.thiagomacedo.com.br) apresenta a visão executiva; 
 
 ## Projetos e Soluções
 
-<div align="center">
-  <img src="assets/projects-grid.svg" alt="Projetos e Soluções: WETH SGI, HostWETH, Plataformas Institucionais e IA Aplicada" width="100%" />
-</div>
+### WETH SGI · `Em evolução contínua`
+**Plataforma modular de gestão empresarial** — Sistema concebido e desenvolvido em **Python** e **PostgreSQL** para unificar rotinas operacionais e administrativas em base única, com controle granular de acesso e camada de automação.
+
+### HostWETH · `Em operação`
+**Infraestrutura gerenciada e serviços digitais** — Ambiente **Linux** estruturado para sites e aplicações com DNS, SSL, políticas de backup e rotinas internas de provisionamento automatizado.
+
+### Plataformas Institucionais · `Em produção`
+**Portais e gestão administrativa setorial** — Sistemas em **PHP** e **MySQL** em produção para entidades setoriais, integrando gestão de associados, cadastros e emissão de documentos.
+
+### IA Aplicada & Automação · `Uso aplicado`
+**Fluxos inteligentes e integração de ferramentas** — Orquestração com **LLMs**, agentes inteligentes, *tool calling* e protocolos **MCP** conectados a APIs, ferramentas externas e processos operacionais.
 
 <br/>
 
@@ -100,22 +108,21 @@ O [site oficial](https://www.thiagomacedo.com.br) apresenta a visão executiva; 
 
 <div align="center">
 
-<img src="assets/github-activity.svg" alt="Atividade no GitHub — 617 contribuições nos últimos 12 meses incluindo repositórios privados" width="100%" />
+<img src="assets/github-activity.svg" alt="Pulso visual de fluxo contínuo em repositórios públicos e privados" width="100%" />
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=thiago95macedo&show_icons=true&hide_border=false&border_color=18283b&border_radius=12&rank_icon=github&include_all_commits=true&bg_color=07111f&title_color=67a8ff&icon_color=2c6fca&text_color=edf2f7" alt="Estatísticas públicas do GitHub" width="520" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=thiago95macedo&hide_border=false&border_color=18283b&border_radius=12&background=07111f&ring=2c6fca&fire=67a8ff&currStreakLabel=67a8ff&sideLabels=edf2f7&currStreakNum=edf2f7&sideNums=edf2f7&dates=8b949e" alt="Sequência de contribuições no GitHub" width="520" />
 
 </div>
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=thiago95macedo&show_icons=true&hide_border=false&border_color=18283b&border_radius=12&rank_icon=github&include_all_commits=true&bg_color=07111f&title_color=67a8ff&icon_color=2c6fca&text_color=edf2f7" alt="Estatísticas públicas do GitHub" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://streak-stats.demolab.com?user=thiago95macedo&hide_border=false&border_color=18283b&border_radius=12&background=07111f&ring=2c6fca&fire=67a8ff&currStreakLabel=67a8ff&sideLabels=edf2f7&currStreakNum=edf2f7&sideNums=edf2f7&dates=8b949e" alt="Sequência de contribuições no GitHub" width="100%" />
-    </td>
-  </tr>
-</table>
+<br/>
 
-<sub><strong>Visibilidade pública &amp; privada:</strong> o painel consolidado e a sequência de contribuições incluem contribuições privadas anonimizadas habilitadas no GitHub (617 nos últimos 12 meses). O card de estatísticas à esquerda reflete apenas repositórios abertos via API pública.</sub>
+<sub><strong>Visibilidade pública &amp; privada:</strong> a sequência de contribuições acima e o gráfico oficial do perfil incluem contribuições privadas anonimizadas habilitadas no GitHub. O painel de estatísticas reflete apenas repositórios públicos via API aberta.</sub>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 

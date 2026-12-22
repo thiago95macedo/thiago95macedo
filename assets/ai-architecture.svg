@@ -1,8 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="archTitle archDesc">
-<title id="archTitle">Arquitetura de Desenvolvimento e IA Aplicada</title>
-<desc id="archDesc">Diagrama animado ilustrando o fluxo entre LLMs e Agentes, Tool Calling e MCP, Engenharia Backend e APIs, e Infraestrutura Linux e Docker.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="116" viewBox="0 0 640 116" role="img" aria-labelledby="archTitle archDesc">
+<title id="archTitle">Fluxo Visual de Arquitetura e IA Aplicada</title>
+<desc id="archDesc">Diagrama visual animado conectando quatro camadas: Inteligência Artificial, Protocolos MCP, Sistemas e APIs, e Infraestrutura em Produção.</desc>
 <defs>
-  <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+  <linearGradient id="archBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#07111f"/>
+    <stop offset="100%" stop-color="#0c1824"/>
+  </linearGradient>
+  <linearGradient id="nodeBg" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0%" stop-color="#101f30"/>
     <stop offset="100%" stop-color="#07111f"/>
   </linearGradient>
@@ -10,75 +14,56 @@
     <stop offset="0%" stop-color="#2c6fca"/>
     <stop offset="100%" stop-color="#67a8ff"/>
   </linearGradient>
-  <path id="flow1" d="M278 125 L334 125"/>
-  <path id="flow2" d="M568 125 L624 125"/>
-  <path id="flow3" d="M858 125 L914 125"/>
-  <path id="returnFlow" d="M1035 198 L1035 224 L160 224 L160 198"/>
+  <path id="f1" d="M132 58 L184 58"/>
+  <path id="f2" d="M292 58 L344 58"/>
+  <path id="f3" d="M452 58 L504 58"/>
 </defs>
 
-<rect width="1200" height="250" rx="16" fill="#07111f"/>
-<rect x="1" y="1" width="1198" height="248" rx="15" fill="none" stroke="#edf2f7" stroke-opacity="0.09"/>
+<rect width="640" height="116" rx="14" fill="url(#archBg)"/>
+<rect x="1" y="1" width="638" height="114" rx="13" fill="none" stroke="#edf2f7" stroke-opacity="0.09"/>
 
 <!-- Connectors -->
-<line x1="278" y1="125" x2="334" y2="125" stroke="url(#cobaltLine)" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-<line x1="568" y1="125" x2="624" y2="125" stroke="url(#cobaltLine)" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-<line x1="858" y1="125" x2="914" y2="125" stroke="url(#cobaltLine)" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="4 4"/>
-<path d="M1035 198 L1035 224 L160 224 L160 198" fill="none" stroke="#67a8ff" stroke-width="1.4" stroke-opacity="0.25" stroke-dasharray="5 5"/>
+<line x1="132" y1="58" x2="184" y2="58" stroke="url(#cobaltLine)" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+<line x1="292" y1="58" x2="344" y2="58" stroke="url(#cobaltLine)" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+<line x1="452" y1="58" x2="504" y2="58" stroke="url(#cobaltLine)" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="4 4"/>
 
-<!-- Animated Data Packets -->
-<circle r="4" fill="#67a8ff">
-  <animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#flow1"/></animateMotion>
-</circle>
-<circle r="4" fill="#67a8ff">
-  <animateMotion dur="1.4s" begin="0.45s" repeatCount="indefinite"><mpath href="#flow2"/></animateMotion>
-</circle>
-<circle r="4" fill="#67a8ff">
-  <animateMotion dur="1.4s" begin="0.9s" repeatCount="indefinite"><mpath href="#flow3"/></animateMotion>
-</circle>
-<circle r="3.5" fill="#34d399">
-  <animateMotion dur="4.2s" repeatCount="indefinite"><mpath href="#returnFlow"/></animateMotion>
-  <animate attributeName="opacity" values="0;1;1;0" dur="4.2s" repeatCount="indefinite"/>
-</circle>
+<circle r="3.5" fill="#67a8ff"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#f1"/></animateMotion></circle>
+<circle r="3.5" fill="#67a8ff"><animateMotion dur="1.4s" begin="0.45s" repeatCount="indefinite"><mpath href="#f2"/></animateMotion></circle>
+<circle r="3.5" fill="#34d399"><animateMotion dur="1.4s" begin="0.9s" repeatCount="indefinite"><mpath href="#f3"/></animateMotion></circle>
 
-<!-- Node 1: LLMs & Agents -->
-<rect x="44" y="48" width="234" height="150" rx="12" fill="url(#cardBg)" stroke="#2c6fca" stroke-opacity="0.65" stroke-width="1.5"/>
-<rect x="44" y="48" width="234" height="3" rx="1.5" fill="url(#cobaltLine)"/>
-<circle cx="72" cy="78" r="5" fill="#67a8ff">
-  <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
-</circle>
-<text x="86" y="83" fill="#67a8ff" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.2">CAMADA 01 · IA</text>
-<text x="64" y="116" fill="#edf2f7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18" font-weight="700">LLMs &amp; Agentes</text>
-<text x="64" y="144" fill="#edf2f7" fill-opacity="0.74" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="13">Orquestração de tarefas,</text>
-<text x="64" y="164" fill="#edf2f7" fill-opacity="0.74" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="13">contexto e validação</text>
+<!-- Node 1: IA / Agentes (Spark/Neural Icon) -->
+<rect x="24" y="20" width="108" height="76" rx="12" fill="url(#nodeBg)" stroke="#2c6fca" stroke-opacity="0.65" stroke-width="1.4"/>
+<rect x="24" y="20" width="108" height="3" rx="1.5" fill="url(#cobaltLine)"/>
+<g transform="translate(66,34)" fill="none" stroke="#67a8ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="3"/>
+  <path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M19.1 4.9l-2.8 2.8M7.7 16.3l-2.8 2.8"/>
+</g>
+<text x="78" y="82" text-anchor="middle" fill="#edf2f7" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="700">IA · LLMs</text>
 
-<!-- Node 2: Tool Calling & MCP -->
-<rect x="334" y="48" width="234" height="150" rx="12" fill="url(#cardBg)" stroke="#edf2f7" stroke-opacity="0.14" stroke-width="1.2"/>
-<circle cx="362" cy="78" r="5" fill="#67a8ff">
-  <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
-</circle>
-<text x="376" y="83" fill="#67a8ff" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.2">CAMADA 02 · PROTOCOLO</text>
-<text x="354" y="116" fill="#edf2f7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18" font-weight="700">Tool Calling &amp; MCP</text>
-<text x="354" y="144" fill="#edf2f7" fill-opacity="0.74" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="13">Model Context Protocol,</text>
-<text x="354" y="164" fill="#edf2f7" fill-opacity="0.74" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="13">webhooks e automação</text>
+<!-- Node 2: MCP / Tool Calling (Link/Protocol Icon) -->
+<rect x="184" y="20" width="108" height="76" rx="12" fill="url(#nodeBg)" stroke="#edf2f7" stroke-opacity="0.14" stroke-width="1.2"/>
+<g transform="translate(226,34)" fill="none" stroke="#67a8ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+</g>
+<text x="238" y="82" text-anchor="middle" fill="#edf2f7" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="700">MCP · APIs</text>
 
-<!-- Node 3: Backend & Data -->
-<rect x="624" y="48" width="234" height="150" rx="12" fill="url(#cardBg)" stroke="#edf2f7" stroke-opacity="0.14" stroke-width="1.2"/>
-<circle cx="652" cy="78" r="5" fill="#67a8ff">
-  <animate attributeName="opacity" values="1;0.35;1" dur="3.0s" repeatCount="indefinite"/>
-</circle>
-<text x="666" y="83" fill="#67a8ff" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.2">CAMADA 03 · CORE</text>
-<text x="644" y="116" fill="#edf2f7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18" font-weight="700">Sistemas &amp; APIs</text>
-<text x="644" y="144" fill="#edf2f7" fill-opacity="0.74" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="13">Python, PHP, JS,</text>
-<text x="644" y="164" fill="#edf2f7" fill-opacity="0.74" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="13">PostgreSQL &amp; MySQL</text>
+<!-- Node 3: Sistemas / Dados (Layers Icon) -->
+<rect x="344" y="20" width="108" height="76" rx="12" fill="url(#nodeBg)" stroke="#edf2f7" stroke-opacity="0.14" stroke-width="1.2"/>
+<g transform="translate(386,34)" fill="none" stroke="#67a8ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+  <polyline points="2 12 12 17 22 12"/>
+  <polyline points="2 17 12 22 22 17"/>
+</g>
+<text x="398" y="82" text-anchor="middle" fill="#edf2f7" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="700">SISTEMAS</text>
 
-<!-- Node 4: Infra & Ops -->
-<rect x="914" y="48" width="242" height="150" rx="12" fill="url(#cardBg)" stroke="#edf2f7" stroke-opacity="0.14" stroke-width="1.2"/>
-<circle cx="942" cy="78" r="5" fill="#34d399">
-  <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
-</circle>
-<text x="956" y="83" fill="#34d399" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.2">CAMADA 04 · OPERAÇÃO</text>
-<text x="934" y="116" fill="#edf2f7" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="18" font-weight="700">Infra &amp; Produção</text>
-<text x="934" y="144" fill="#edf2f7" fill-opacity="0.74" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="13">Linux, Docker, Caddy,</text>
-<text x="934" y="164" fill="#edf2f7" fill-opacity="0.74" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="13">DNS, SSL &amp; Governança</text>
+<!-- Node 4: Infra / Produção (Server/Shield Icon) -->
+<rect x="504" y="20" width="112" height="76" rx="12" fill="url(#nodeBg)" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.2"/>
+<g transform="translate(548,34)" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="2" y="3" width="20" height="8" rx="2"/>
+  <rect x="2" y="13" width="20" height="8" rx="2"/>
+  <line x1="6" y1="7" x2="6.01" y2="7"/>
+  <line x1="6" y1="17" x2="6.01" y2="17"/>
+</g>
+<text x="560" y="82" text-anchor="middle" fill="#edf2f7" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" font-weight="700">PRODUÇÃO</text>
 </svg>
-
