@@ -110,15 +110,18 @@ O [site oficial](https://www.thiagomacedo.com.br) apresenta a visão executiva; 
 
 <img src="assets/github-activity.svg" alt="Pulso visual de fluxo contínuo em repositórios públicos e privados" width="100%" />
 
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=thiago95macedo&show_icons=true&hide_border=false&border_color=18283b&border_radius=12&rank_icon=github&include_all_commits=true&bg_color=07111f&title_color=67a8ff&icon_color=2c6fca&text_color=edf2f7" alt="Estatísticas públicas do GitHub" width="520" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=thiago95macedo&hide_border=false&border_color=18283b&border_radius=12&background=07111f&ring=2c6fca&fire=67a8ff&currStreakLabel=67a8ff&sideLabels=edf2f7&currStreakNum=edf2f7&sideNums=edf2f7&dates=8b949e" alt="Sequência de contribuições no GitHub" width="520" />
-
 </div>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=thiago95macedo&show_icons=true&hide_border=false&border_color=18283b&border_radius=12&rank_icon=github&include_all_commits=true&bg_color=07111f&title_color=67a8ff&icon_color=2c6fca&text_color=edf2f7" alt="Estatísticas públicas do GitHub" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://streak-stats.demolab.com?user=thiago95macedo&card_width=467&hide_border=false&border_color=18283b&border_radius=12&background=07111f&ring=2c6fca&fire=67a8ff&currStreakLabel=67a8ff&sideLabels=edf2f7&currStreakNum=edf2f7&sideNums=edf2f7&dates=8b949e" alt="Sequência de contribuições no GitHub" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
