@@ -1,0 +1,19 @@
+# Segredos e credenciais (repositório público — nunca versionar)
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.secret
+
+# Ferramentas locais e caches
+graphify-out/
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+
