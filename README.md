@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://www.thiagomacedo.com.br">
-  <img src="assets/banner.svg" alt="Thiago Macêdo — Tecnologia, Inteligência Artificial e Arquitetura de Soluções" width="100%" />
+  <img src="assets/banner.svg" alt="Thiago Macêdo — Tecnologia, IA Aplicada e Arquitetura de Soluções" width="100%" />
 </a>
 
 <br/><br/>
@@ -26,7 +26,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=67A8FF&center=true&vCenter=true&width=860&lines=LLMs%2C+Agentes+Inteligentes+%26+Orquestra%C3%A7%C3%A3o+de+Tarefas;Tool+Calling%2C+Protocolos+MCP+%26+Automa%C3%A7%C3%A3o+de+Processos;Arquitetura+Modular+em+Python%2C+PHP%2C+PostgreSQL+%26+MySQL;Infraestrutura+Linux%2C+Docker%2C+Caddy+%26+Servi%C3%A7os+Digitais" alt="Especialidades de desenvolvimento em animação" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=850&color=67A8FF&center=true&vCenter=true&width=820&lines=IA+aplicada%2C+agentes+inteligentes+%26+orquestra%C3%A7%C3%A3o;Tool+calling%2C+MCP+%26+automa%C3%A7%C3%A3o+de+processos;Arquitetura+de+software+em+Python%2C+PHP+%26+PostgreSQL;Infraestrutura+Linux%2C+Docker+%26+servi%C3%A7os+em+produ%C3%A7%C3%A3o" alt="Especialidades em foco" />
 
 </div>
 
@@ -34,53 +34,35 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Capacidades de Desenvolvimento & IA Aplicada
+## Capacidades e Especialidades
 
-Atuo na interseção entre **engenharia de software, inteligência artificial aplicada, arquitetura de sistemas e gestão operacional** — concebendo, integrando e colocando em operação soluções que conectam código, dados e processos reais.
+O [site oficial](https://www.thiagomacedo.com.br) apresenta a visão executiva; este perfil reúne o que construo em código, arquitetura e operação.
 
 <div align="center">
-  <img src="assets/ai-architecture.svg" alt="Fluxo animado de arquitetura: LLMs e Agentes, Tool Calling e MCP, Sistemas e APIs, Infraestrutura e Produção" width="100%" />
+  <img src="assets/ai-architecture.svg" alt="Arquitetura de IA Aplicada: LLMs e Agentes, Tool Calling e MCP, Sistemas e APIs, Infraestrutura e Produção" width="100%" />
 </div>
 
 <br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>◈ Inteligência Artificial, Agentes &amp; Automação</strong><br/><br/>
-      Desenvolvimento de fluxos com modelos de linguagem (LLMs), agentes inteligentes, orquestração de tarefas, <em>tool calling</em> e protocolos <strong>MCP (Model Context Protocol)</strong> conectados a APIs, ferramentas externas e rotinas operacionais.
-    </td>
-    <td width="50%" valign="top">
-      <strong>◈ Arquitetura &amp; Desenvolvimento de Soluções</strong><br/><br/>
-      Concepção e engenharia de sistemas corporativos, plataformas modulares e portais web em <strong>Python, PHP e JavaScript</strong>, com modelagem relacional em <strong>PostgreSQL e MySQL</strong> e controle granular de acesso.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>◈ Integrações &amp; APIs</strong><br/><br/>
-      Comunicação entre plataformas via REST, JSON-RPC e webhooks, automação de rotinas administrativas e integração de serviços em ambientes corporativos e institucionais.
-    </td>
-    <td width="50%" valign="top">
-      <strong>◈ Infraestrutura &amp; Produção</strong><br/><br/>
-      Sustentação de servidores <strong>Linux</strong>, containers <strong>Docker</strong>, proxy reverso <strong>Caddy</strong>, DNS, SSL, rotinas de backup e fluxos internos de provisionamento automatizado.
-    </td>
-  </tr>
-</table>
+> **Inteligência artificial e agentes** — Desenvolvimento de fluxos com modelos de linguagem (LLMs), orquestração de tarefas, *tool calling* e protocolos **MCP (Model Context Protocol)** conectados a APIs e rotinas reais.
+
+> **Arquitetura de soluções** — Concepção e engenharia de plataformas modulares, sistemas corporativos e portais web em **Python**, **PHP** e **JavaScript**, com modelagem relacional em **PostgreSQL** e **MySQL**.
+
+> **Integrações e automação** — Comunicação entre sistemas via REST, JSON-RPC e webhooks, automação de fluxos administrativos e integração de serviços em ambientes operacionais e regulados.
+
+> **Infraestrutura e operações** — Sustentação de servidores **Linux**, containers **Docker**, proxy reverso **Caddy**, DNS, SSL, rotinas de backup e provisionamento automatizado em produção.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Projetos & Soluções
+## Projetos e Soluções
 
-### ◈ Sistemas & Plataformas
+<div align="center">
+  <img src="assets/projects-grid.svg" alt="Projetos e Soluções: WETH SGI, HostWETH, Plataformas Institucionais e IA Aplicada" width="100%" />
+</div>
 
-| Iniciativa | Situação | Escopo Técnico |
-|:--|:--|:--|
-| **WETH SGI** | `Em evolução contínua` | Sistema modular de gestão empresarial concebido e desenvolvido em **Python** e **PostgreSQL** para unificar rotinas operacionais e administrativas em base única, com controle granular de acesso e camada de automação. |
-| **HostWETH** | `Em operação` | Ambiente de hospedagem gerenciada para sites e aplicações, estruturado com servidores **Linux**, DNS, SSL e políticas de backup, apoiado por rotinas internas de provisionamento automatizado. |
-| **Plataformas Institucionais** | `Em produção` | Portais institucionais e sistemas administrativos em **PHP** e **MySQL** colocados em operação para entidades setoriais, integrando gestão de associados, cadastros e emissão de documentos. |
-| **IA Aplicada & Automação** | `Uso aplicado e desenvolvimento` | Concepção e integração de workflows com **LLMs**, agentes inteligentes, *tool calling* e servidores **MCP** conectados a APIs, ferramentas externas e rotinas operacionais. |
+<br/>
 
-### ◈ Repositórios Públicos no GitHub
+### Evidência Técnica · Repositórios Públicos
 
 | Repositório | Foco |
 |:--|:--|
@@ -91,17 +73,13 @@ Atuo na interseção entre **engenharia de software, inteligência artificial ap
 | [**BrazilFiscalReport**](https://github.com/thiago95macedo/BrazilFiscalReport) | Geração de relatórios fiscais brasileiros |
 | [**receita-tools**](https://github.com/thiago95macedo/receita-tools) | Ferramentas para rotinas e dados fiscais |
 
-<sub>Os repositórios públicos podem incluir contribuições, adaptações ou trabalhos derivados. Consulte o histórico e as licenças de cada projeto.</sub>
+<sub>A maior parte das entregas produtivas ocorre em repositórios privados sob confidencialidade. Os repositórios acima reúnem contribuições abertas, adaptações e ferramentas técnicas públicas.</sub>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Stack Tecnológica
+## Base Técnica e Atuação
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,php,js,ts,postgres,mysql,linux,docker,html,css,git,github&perline=6&theme=dark" alt="Stack Tecnológica" />
-
-<br/><br/>
 
 ![Python](https://img.shields.io/badge/Python-07111f?style=flat-square&logo=python&logoColor=67a8ff)
 ![PHP](https://img.shields.io/badge/PHP-07111f?style=flat-square&logo=php&logoColor=67a8ff)
@@ -114,17 +92,7 @@ Atuo na interseção entre **engenharia de software, inteligência artificial ap
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## Atuação Executiva & Institucional
-
-- **WETH Tecnologia** *(CEO e Fundador · Dez/2020 – Atual)* — Direção estratégica e tecnológica, transformação digital, soluções próprias, automação de processos e projetos sob medida.
-- **JTLab** *(Diretor de Operações e Tecnologia · Mai/2024 – Atual)* — Direção integrada de operações, atendimento técnico e tecnologia no setor laboratorial.
-- **INFA** *(Diretor de Expansão · Nov/2025 – Atual)* — Consolidação regional no Amazonas, parcerias institucionais e abertura comercial em segmento regulado.
-- **Patrulha Aérea Civil da Amazônia Legal** *(Relações Institucionais · Jan/2021 – Atual)* — Pautas institucionais, agendas e interlocução com entidades ligadas à aviação na Região Norte.
-- **SINTRENORTE** *(Representação Setorial e Plataformas Digitais · Jan/2021 – Atual)* — Representação setorial, interlocução institucional e entrega de plataformas digitais para gestão de associados.
-
-<sub>**Formação:** Bacharelado em Ciência da Computação · **Trajetória anterior:** PRO Sata (ANAC/Infraero), ADAX Technology, Geminiss Solutions (África do Sul &amp; Moçambique), UP Computadores &amp; GT Computadores (Brasil &amp; Portugal).</sub>
+**Atuação executiva e institucional:** **WETH Tecnologia** *(CEO e Fundador)* · **JTLab** *(Diretor de Operações e Tecnologia)* · **INFA** *(Diretor de Expansão)* · **Patrulha Aérea Civil da Amazônia Legal** *(Relações Institucionais)* · **SINTRENORTE** *(Representação Setorial e Plataformas Digitais)*.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -142,25 +110,25 @@ Atuo na interseção entre **engenharia de software, inteligência artificial ap
       <img src="https://github-readme-stats.vercel.app/api?username=thiago95macedo&show_icons=true&hide_border=false&border_color=18283b&border_radius=12&rank_icon=github&include_all_commits=true&bg_color=07111f&title_color=67a8ff&icon_color=2c6fca&text_color=edf2f7" alt="Estatísticas públicas do GitHub" width="100%" />
     </td>
     <td width="50%" align="center">
-      <img src="https://streak-stats.demolab.com?user=thiago95macedo&hide_border=false&border=18283b&border_radius=12&background=07111f&ring=2c6fca&fire=67a8ff&currStreakLabel=67a8ff&sideLabels=edf2f7&currStreakNum=edf2f7&sideNums=edf2f7&dates=8b949e" alt="Sequência de contribuições no GitHub" width="100%" />
+      <img src="https://streak-stats.demolab.com?user=thiago95macedo&hide_border=false&border_color=18283b&border_radius=12&background=07111f&ring=2c6fca&fire=67a8ff&currStreakLabel=67a8ff&sideLabels=edf2f7&currStreakNum=edf2f7&sideNums=edf2f7&dates=8b949e" alt="Sequência de contribuições no GitHub" width="100%" />
     </td>
   </tr>
 </table>
 
-<sub><strong>Visibilidade pública &amp; privada:</strong> o painel consolidado e a sequência de contribuições incluem contribuições privadas anonimizadas do GitHub (617 nos últimos 12 meses). O card de estatísticas à esquerda reflete apenas repositórios públicos via API aberta.</sub>
+<sub><strong>Visibilidade pública &amp; privada:</strong> o painel consolidado e a sequência de contribuições incluem contribuições privadas anonimizadas habilitadas no GitHub (617 nos últimos 12 meses). O card de estatísticas à esquerda reflete apenas repositórios abertos via API pública.</sub>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
 
 <a href="https://www.thiagomacedo.com.br">
-  <img src="assets/logo.png" alt="Thiago Macêdo" width="160" />
+  <img src="assets/logo.png" alt="Thiago Macêdo" width="150" />
 </a>
 
 <br/><br/>
 
 **Vamos construir algo relevante?**  
-Projetos de tecnologia e IA aplicada · Arquitetura de soluções · Consultoria · Parcerias estratégicas
+IA aplicada · Arquitetura de soluções · Automação de processos · Parcerias estratégicas
 
 <br/>
 
