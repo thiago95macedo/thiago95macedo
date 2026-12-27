@@ -6,12 +6,16 @@ Este arquivo define a identidade normativa autossuficiente e os critérios de go
 
 ## 1. Identidade e Escopo do Projeto
 
-- **Natureza:** Repositório público de perfil profissional no GitHub (`README.md` + `assets/banner.svg`).
+- **Natureza:** Repositório público de perfil profissional no GitHub (`README.md` + `assets/`).
 - **Stack:** GitHub Flavored Markdown (GFM), HTML inline compatível com renderização do GitHub e SVG vetorial.
 - **Arquivos Principais:**
   - `README.md` — Conteúdo principal do perfil profissional, links públicos, portfólio e badges.
   - `assets/banner.svg` — Banner visual vetorial exibido no topo do perfil.
-- **Infraestrutura Local:** Não aplicável. Este repositório não utiliza contêineres Docker, Caddy `*.test`, banco de dados ou serviços em background.
+  - `assets/ai-architecture.svg` — Diagrama vetorial do fluxo IA · MCP · Sistemas · Produção.
+  - `assets/github-activity.svg` — Pulso visual de fluxo contínuo em repositórios públicos e privados.
+  - `assets/divider.svg` — Divisor horizontal vetorial animado entre seções.
+  - `assets/logo.png` — Logomarca exibida no rodapé do perfil.
+- **Infraestrutura Local:** Não aplicável. Este repositório não utiliza contêineres Docker, Traefik/Dokploy, DNS local, banco de dados ou serviços em background.
 
 ---
 
@@ -20,7 +24,7 @@ Este arquivo define a identidade normativa autossuficiente e os critérios de go
 Para demandas técnicas neste repositório, utilize o protocolo de coordenação em sessão única:
 
 - **Skill de Coordenação:** `.agents/skills/weth-agent-coordination/SKILL.md`
-- **Skill Especializada Local:** `.agents/skills/svg-design/SKILL.md` (para manutenção ou evolução de `assets/banner.svg`).
+- **Skill Especializada Local:** `.agents/skills/svg-design/SKILL.md` (para manutenção ou evolução dos SVGs em `assets/`).
 - **Princípio de Parcimônia:** Ative apenas o necessário para Markdown/GFM ou SVG. Não carregue nem vincule frameworks web, bibliotecas externas ou fluxos multiagente legados.
 
 ---
