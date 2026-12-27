@@ -136,7 +136,7 @@ O [site oficial](https://www.thiagomacedo.com.br) apresenta a visão executiva; 
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thiago95macedo&show_icons=true&hide_border=false&border_color=18283b&border_radius=12&rank_icon=github&include_all_commits=true&bg_color=07111f&title_color=67a8ff&icon_color=2c6fca&text_color=edf2f7" alt="Estatísticas públicas do GitHub" height="175" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=thiago95macedo&show_icons=true&hide_border=false&border_color=18283b&border_radius=12&rank_icon=github&include_all_commits=true&bg_color=07111f&title_color=67a8ff&icon_color=2c6fca&text_color=edf2f7" alt="Estatísticas públicas do GitHub" height="175" />
   &nbsp;
   <img src="https://streak-stats.demolab.com?user=thiago95macedo&hide_border=false&border_color=18283b&border_radius=12&background=07111f&ring=2c6fca&fire=67a8ff&currStreakLabel=67a8ff&sideLabels=edf2f7&currStreakNum=edf2f7&sideNums=edf2f7&dates=8b949e" alt="Sequência de contribuições no GitHub" height="175" />
 </div>
