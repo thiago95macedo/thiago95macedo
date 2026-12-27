@@ -74,7 +74,7 @@ O [site oficial](https://www.thiagomacedo.com.br) apresenta a visão executiva; 
 |:--|:--|:--|
 | **WETH SGI / Core WETH** | `Em evolução` | Plataforma ERP modular em **Python**, **PostgreSQL** e **Owl 3** (XML/QWeb), com controle granular de acesso, automação e camada de IA. |
 | **WETH Connect** | `Em evolução` | Plataforma independente de identidade (**SSO/RBAC**), emissão de **JWT `RS256`**, publicação **JWKS** com rotação de chaves e auditoria em **FastAPI + PostgreSQL**. |
-| **WETH Stone Bridge** | `Em produção` | Gateway resiliente para ingestão e roteamento de webhooks de pagamento com idempotência, fila transacional em **PostgreSQL** (`SKIP LOCKED`), **HMAC-SHA256** e worker desacoplado em **FastAPI / Python**. |
+| **WETH Stone Bridge** | `Em produção` | Gateway resiliente para **automatização de pagamentos em PDV e maquinetas**, com idempotência, fila transacional em **PostgreSQL** (`SKIP LOCKED`), **HMAC-SHA256** e worker desacoplado em **FastAPI / Python**. |
 | **WETH GPI** | `Em evolução` | Monorepo fullstack com **Next.js 15**, **React 19**, **Fastify**, **TypeScript**, **Redis/BullMQ**, **Leaflet**, storage **S3** e integração com **Google Gemini**. |
 | **Ecossistema MCP & Code Mode** | `Uso aplicado` | Servidores **Model Context Protocol** (`weth-mcp`, `codemode-mcp`, `whmcs-mcp`, `whm-mcp`, `cpanel-mcp`, `cloudflare-mcp`, `thunderbird-mcp`, `unsplash-mcp`) com transporte **stdio / JSON-RPC 2.0** e sandbox AST auditado. |
 | **WETH Agent Coordination & Skills** | `Uso aplicado` | Arquitetura de governança, catálogo de skills especializadas e coordenação de agentes de IA para engenharia de software e operações. |
