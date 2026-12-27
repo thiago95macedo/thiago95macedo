@@ -14,6 +14,9 @@
     <stop offset="0%" stop-color="#2c6fca"/>
     <stop offset="100%" stop-color="#67a8ff"/>
   </linearGradient>
+  <clipPath id="node1Clip">
+    <rect x="24" y="20" width="108" height="76" rx="12"/>
+  </clipPath>
   <path id="f1" d="M132 58 L184 58"/>
   <path id="f2" d="M292 58 L344 58"/>
   <path id="f3" d="M452 58 L504 58"/>
@@ -33,7 +36,7 @@
 
 <!-- Node 1: IA / Agentes (Spark/Neural Icon) -->
 <rect x="24" y="20" width="108" height="76" rx="12" fill="url(#nodeBg)" stroke="#2c6fca" stroke-opacity="0.65" stroke-width="1.4"/>
-<rect x="24" y="20" width="108" height="3" rx="1.5" fill="url(#cobaltLine)"/>
+<rect x="24" y="20" width="108" height="3.5" fill="url(#cobaltLine)" clip-path="url(#node1Clip)"/>
 <g transform="translate(66,34)" fill="none" stroke="#67a8ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
   <circle cx="12" cy="12" r="3"/>
   <path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M19.1 4.9l-2.8 2.8M7.7 16.3l-2.8 2.8"/>
