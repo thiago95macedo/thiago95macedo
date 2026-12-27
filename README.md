@@ -88,36 +88,36 @@ O [site oficial](https://www.thiagomacedo.com.br) apresenta a visão executiva; 
 <div align="center">
 
 <sub><strong>IA, Agentes &amp; Backend</strong></sub><br/>
-![Python](https://img.shields.io/badge/Python-07111f?style=flat-square&logo=python&logoColor=67a8ff)
-![FastAPI](https://img.shields.io/badge/FastAPI-07111f?style=flat-square&logo=fastapi&logoColor=67a8ff)
-![Node.js](https://img.shields.io/badge/Node.js-07111f?style=flat-square&logo=nodedotjs&logoColor=67a8ff)
-![Fastify](https://img.shields.io/badge/Fastify-07111f?style=flat-square&logo=fastify&logoColor=67a8ff)
-![PHP](https://img.shields.io/badge/PHP-07111f?style=flat-square&logo=php&logoColor=67a8ff)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-07111f?style=flat-square&logo=googlegemini&logoColor=67a8ff)
-![MCP](https://img.shields.io/badge/MCP-JSON--RPC%202.0-07111f?style=flat-square&labelColor=0c1824&color=2c6fca)
+<img src="https://img.shields.io/badge/Python-Core-2c6fca?style=flat-square&logo=python&logoColor=edf2f7&labelColor=0c1824" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-APIs-2c6fca?style=flat-square&logo=fastapi&logoColor=edf2f7&labelColor=0c1824" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Node.js-Runtime-2c6fca?style=flat-square&logo=nodedotjs&logoColor=edf2f7&labelColor=0c1824" alt="Node.js" />
+<img src="https://img.shields.io/badge/Fastify-HTTP-2c6fca?style=flat-square&logo=fastify&logoColor=edf2f7&labelColor=0c1824" alt="Fastify" />
+<img src="https://img.shields.io/badge/PHP-Web-2c6fca?style=flat-square&logo=php&logoColor=edf2f7&labelColor=0c1824" alt="PHP" />
+<img src="https://img.shields.io/badge/Gemini-LLMs-2c6fca?style=flat-square&logo=googlegemini&logoColor=edf2f7&labelColor=0c1824" alt="Google Gemini" />
+<img src="https://img.shields.io/badge/MCP-JSON--RPC%202.0-2c6fca?style=flat-square&labelColor=0c1824" alt="MCP" />
 
 <br/>
 
 <sub><strong>Frontend, Dados &amp; Filas</strong></sub><br/>
-![TypeScript](https://img.shields.io/badge/TypeScript-07111f?style=flat-square&logo=typescript&logoColor=67a8ff)
-![React](https://img.shields.io/badge/React%2019-07111f?style=flat-square&logo=react&logoColor=67a8ff)
-![Next.js](https://img.shields.io/badge/Next.js%2015-07111f?style=flat-square&logo=nextdotjs&logoColor=edf2f7)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-07111f?style=flat-square&logo=tailwindcss&logoColor=67a8ff)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-07111f?style=flat-square&logo=postgresql&logoColor=67a8ff)
-![MySQL](https://img.shields.io/badge/MySQL-07111f?style=flat-square&logo=mysql&logoColor=67a8ff)
-![Redis](https://img.shields.io/badge/Redis%20%2F%20BullMQ-07111f?style=flat-square&logo=redis&logoColor=67a8ff)
+<img src="https://img.shields.io/badge/TypeScript-Fullstack-2c6fca?style=flat-square&logo=typescript&logoColor=edf2f7&labelColor=0c1824" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-19-2c6fca?style=flat-square&logo=react&logoColor=edf2f7&labelColor=0c1824" alt="React 19" />
+<img src="https://img.shields.io/badge/Next.js-15-2c6fca?style=flat-square&logo=nextdotjs&logoColor=edf2f7&labelColor=0c1824" alt="Next.js 15" />
+<img src="https://img.shields.io/badge/Tailwind-CSS-2c6fca?style=flat-square&logo=tailwindcss&logoColor=edf2f7&labelColor=0c1824" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/PostgreSQL-17-2c6fca?style=flat-square&logo=postgresql&logoColor=edf2f7&labelColor=0c1824" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MySQL-8-2c6fca?style=flat-square&logo=mysql&logoColor=edf2f7&labelColor=0c1824" alt="MySQL" />
+<img src="https://img.shields.io/badge/Redis-BullMQ-2c6fca?style=flat-square&logo=redis&logoColor=edf2f7&labelColor=0c1824" alt="Redis / BullMQ" />
 
 <br/>
 
 <sub><strong>Infraestrutura &amp; Qualidade</strong></sub><br/>
-![Linux](https://img.shields.io/badge/Linux-07111f?style=flat-square&logo=linux&logoColor=67a8ff)
-![Docker](https://img.shields.io/badge/Docker-07111f?style=flat-square&logo=docker&logoColor=67a8ff)
-![Traefik](https://img.shields.io/badge/Traefik-07111f?style=flat-square&logo=traefikproxy&logoColor=67a8ff)
-![Caddy](https://img.shields.io/badge/Caddy-07111f?style=flat-square&logo=caddy&logoColor=67a8ff)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-07111f?style=flat-square&logo=cloudflare&logoColor=67a8ff)
-![Playwright](https://img.shields.io/badge/Playwright-07111f?style=flat-square&logo=playwright&logoColor=67a8ff)
-![Vitest](https://img.shields.io/badge/Vitest-07111f?style=flat-square&logo=vitest&logoColor=67a8ff)
-![pytest](https://img.shields.io/badge/pytest-07111f?style=flat-square&logo=pytest&logoColor=67a8ff)
+<img src="https://img.shields.io/badge/Linux-Server-2c6fca?style=flat-square&logo=linux&logoColor=edf2f7&labelColor=0c1824" alt="Linux" />
+<img src="https://img.shields.io/badge/Docker-Compose-2c6fca?style=flat-square&logo=docker&logoColor=edf2f7&labelColor=0c1824" alt="Docker" />
+<img src="https://img.shields.io/badge/Traefik-Proxy-2c6fca?style=flat-square&logo=traefikproxy&logoColor=edf2f7&labelColor=0c1824" alt="Traefik" />
+<img src="https://img.shields.io/badge/Caddy-TLS-2c6fca?style=flat-square&logo=caddy&logoColor=edf2f7&labelColor=0c1824" alt="Caddy" />
+<img src="https://img.shields.io/badge/Cloudflare-Edge-2c6fca?style=flat-square&logo=cloudflare&logoColor=edf2f7&labelColor=0c1824" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/Playwright-E2E-2c6fca?style=flat-square&logo=playwright&logoColor=edf2f7&labelColor=0c1824" alt="Playwright" />
+<img src="https://img.shields.io/badge/Vitest-Unit-2c6fca?style=flat-square&logo=vitest&logoColor=edf2f7&labelColor=0c1824" alt="Vitest" />
+<img src="https://img.shields.io/badge/pytest-Python-2c6fca?style=flat-square&logo=pytest&logoColor=edf2f7&labelColor=0c1824" alt="pytest" />
 
 </div>
 
@@ -135,11 +135,16 @@ O [site oficial](https://www.thiagomacedo.com.br) apresenta a visão executiva; 
 
 </div>
 
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=thiago95macedo&show_icons=true&hide_border=false&border_color=18283b&border_radius=12&rank_icon=github&include_all_commits=true&bg_color=07111f&title_color=67a8ff&icon_color=2c6fca&text_color=edf2f7" alt="Estatísticas públicas do GitHub" height="175" />
-  &nbsp;
-  <img src="https://streak-stats.demolab.com?user=thiago95macedo&hide_border=false&border_color=18283b&border_radius=12&background=07111f&ring=2c6fca&fire=67a8ff&currStreakLabel=67a8ff&sideLabels=edf2f7&currStreakNum=edf2f7&sideNums=edf2f7&dates=8b949e" alt="Sequência de contribuições no GitHub" height="175" />
-</div>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=thiago95macedo&show_icons=true&hide_border=false&border_color=1f334d&border_radius=12&rank_icon=github&include_all_commits=true&bg_color=07111f&title_color=67a8ff&icon_color=2c6fca&text_color=edf2f7" alt="Estatísticas públicas do GitHub" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://streak-stats.demolab.com?user=thiago95macedo&card_width=467&card_height=195&hide_border=false&border=1f334d&stroke=1f334d&border_radius=12&background=07111f&ring=2c6fca&fire=67a8ff&currStreakLabel=67a8ff&sideLabels=edf2f7&currStreakNum=edf2f7&sideNums=edf2f7&dates=8b949e" alt="Sequência de contribuições no GitHub" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
